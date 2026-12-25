@@ -1,98 +1,83 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:FF0080,50:7928CA,100:00DFD8&text=Anusuya%20S&fontSize=70&fontColor=ffffff&desc=Full%20Stack%20Developer%20%7C%20Enthusiastic%20AI%20Developer&descAlignY=72&animation=twinkling" alt="Anusuya S, Full Stack Developer and Enthusiastic AI Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0F172A,50:1E3A8A,100:0F766E&text=Anusuya%20S&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Enthusiastic%20AI%20Developer&descSize=20&descAlignY=60&animation=fadeIn" alt="Anusuya S, Full Stack Developer and Enthusiastic AI Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=FF0080&center=true&vCenter=true&width=620&lines=Hello!+Welcome+to+my+world;I+build+web+apps+end+to+end;AI+that+answers+in+Tamil+and+English;Let%27s+build+something+together" alt="What I do" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=600&lines=Building+web+apps+end+to+end;AI+that+answers+from+real+documents;Open+to+full-time+roles" alt="What I do" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://in.linkedin.com/in/anusuya-sanjeevirajan-960150277)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-FF0080?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anusuya201004@gmail.com)
-![Status](https://img.shields.io/badge/Status-Open_to_Work-00C853?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E3A8A?style=for-the-badge)](https://in.linkedin.com/in/anusuya-sanjeevirajan-960150277)
+[![Email](https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anusuya201004@gmail.com)
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:FF0080,100:FF8C00&text=About%20Me&fontSize=28&fontColor=ffffff" alt="About Me" />
+## About me
 
-- 🎓 **B.Tech in AI and Data Science**, Dr. N.G.P. Institute of Technology (CGPA 8.07)
-- 💡 I take ideas from database tables to screens people enjoy
-- 🤖 Excited by AI that answers from real documents
-- 🗣️ **Tamil** and **English**
+- **Education:** B.Tech in AI and Data Science, Dr. N.G.P. Institute of Technology, CGPA 8.07
+- **Focus:** full stack web apps and AI that answers from real documents
+- **Languages:** Tamil and English
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:7928CA,100:FF0080&text=Tech%20Stack&fontSize=28&fontColor=ffffff" alt="Tech Stack" />
+## Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,threejs,html,css,nodejs,express,python,django,flask,fastapi,java,postgres,mongodb,mysql,sqlite,firebase,git,github,vscode,postman,replit&perline=8" alt="My tech stack" />
+<img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,threejs,html,css,nodejs,express,python,django,flask,fastapi,java,postgres,mongodb,mysql,sqlite,firebase,git,github,vscode,postman,replit&perline=8" alt="Tech stack" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:0070F3,100:00DFD8&text=AI%20and%20Other%20Tools&fontSize=28&fontColor=ffffff" alt="AI and Other Tools" />
+## AI tools
 
 <div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.0.0/dark/openai.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/openai.png" width="48" alt="ChatGPT" title="ChatGPT"></picture>&emsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/claude-color.png" width="48" alt="Claude" title="Claude">&emsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/gemini-color.png" width="48" alt="Gemini" title="Gemini">&emsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/groq.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/groq.png" width="48" alt="Groq" title="Groq"></picture>&emsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/deepseek-color.png" width="48" alt="DeepSeek" title="DeepSeek">&emsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/codex-color.png" width="48" alt="Codex" title="Codex">&emsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/githubcopilot.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/githubcopilot.png" width="48" alt="GitHub Copilot" title="GitHub Copilot"></picture>&emsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/cursor.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/cursor.png" width="48" alt="Cursor" title="Cursor"></picture>&emsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/windsurf.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/windsurf.png" width="48" alt="Windsurf" title="Windsurf"></picture>&emsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/lovable-color.png" width="48" alt="Lovable" title="Lovable">
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge)
-![Blackbox](https://img.shields.io/badge/Blackbox-222222?style=for-the-badge)
-![Codex](https://img.shields.io/badge/Codex-7928CA?style=for-the-badge)
-![Copilot](https://img.shields.io/badge/GitHub_Copilot-8957E5?style=for-the-badge)
-![Cursor](https://img.shields.io/badge/Cursor-111111?style=for-the-badge)
-![Windsurf](https://img.shields.io/badge/Windsurf-00B3A4?style=for-the-badge)
-![Lovable](https://img.shields.io/badge/Lovable-FF0080?style=for-the-badge)
-![Emergent](https://img.shields.io/badge/Emergent-FF8C00?style=for-the-badge)
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square)
-![Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=flat-square)
-
+Also: Blackbox AI and Emergent
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:00C853,100:00DFD8&text=Featured%20Projects&fontSize=28&fontColor=ffffff" alt="Featured Projects" />
+## Data, office and design
 
-| Project | What it does | Code |
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jupyter/jupyter-original.svg" width="48" alt="Jupyter" title="Jupyter Notebook">&emsp;
+<img src="https://api.iconify.design/simple-icons/googlecolab.svg?color=%23F9AB00" width="48" alt="Colab" title="Google Colab">&emsp;
+<img src="https://api.iconify.design/vscode-icons/file-type-excel.svg" width="48" alt="Excel" title="Excel">&emsp;
+<img src="https://api.iconify.design/vscode-icons/file-type-powerpoint.svg" width="48" alt="PowerPoint" title="PowerPoint">&emsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" width="48" alt="Canva" title="Canva">&emsp;
+<img src="https://api.iconify.design/logos/microsoft-teams.svg" width="48" alt="Teams" title="Microsoft Teams">
+</div>
+
+## Featured projects
+
+| Project | What it does | Built with |
 |---|---|---|
-| 🌾 **AgriSense AI** | Farming answers from official documents | [![View](https://img.shields.io/badge/View-00C853?style=for-the-badge)](https://github.com/AnusuyaSanjeevirajan/AgriSenseAI) |
-| 📄 **Resume Analysis** | Resume insights and job recommendations | [![View](https://img.shields.io/badge/View-0070F3?style=for-the-badge)](https://github.com/AnusuyaSanjeevirajan/ResumeAnalysis) |
-| 🛒 **E-commerce Store** | Products, cart and wishlist | [![View](https://img.shields.io/badge/View-FF8C00?style=for-the-badge)](https://github.com/AnusuyaSanjeevirajan/ecommerce-app) |
-| ✅ **Task Manager** | Search, filters and progress tracking | [![View](https://img.shields.io/badge/View-FF0080?style=for-the-badge)](https://github.com/AnusuyaSanjeevirajan/task-manager) |
-| 🎓 **Student Management** | Secure login and analytics | [![View](https://img.shields.io/badge/View-7928CA?style=for-the-badge)](https://github.com/AnusuyaSanjeevirajan/Student-Management-System-with-User-Authentication) |
+| [**AgriSense AI**](https://github.com/AnusuyaSanjeevirajan/AgriSenseAI) | Farming answers in Tamil or English | Python, Gemini, Streamlit |
+| [**Resume Analysis**](https://github.com/AnusuyaSanjeevirajan/ResumeAnalysis) | Resume analysis and job recommendations | React, Express, FastAPI |
+| [**E-commerce Store**](https://github.com/AnusuyaSanjeevirajan/ecommerce-app) | Products, cart and wishlist | React, TypeScript |
+| [**Task Manager**](https://github.com/AnusuyaSanjeevirajan/task-manager) | Search, filters and progress tracking | React, Express, MongoDB |
 
-```mermaid
-flowchart LR
-  A[📚 PDFs]:::a --> B[✂️ Chunk]:::b --> C[🧠 Embed]:::c --> D[🔍 Retrieve]:::d --> E[💬 Answer]:::e
-  classDef a fill:#FF0080,color:#fff
-  classDef b fill:#FF8C00,color:#000
-  classDef c fill:#00C853,color:#000
-  classDef d fill:#0070F3,color:#fff
-  classDef e fill:#7928CA,color:#fff
-```
+## Experience
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:FF8C00,100:FFD600&text=Experience&fontSize=28&fontColor=ffffff" alt="Experience" />
+**Full Stack Developer Intern**, Ulagi IT Services Pvt. Ltd, Tirunelveli (Jun 2026 to Nov 2026)<br>
+Built ITSM modules with React, TypeScript, Node.js, Express and PostgreSQL.
 
-> [!IMPORTANT]
-> **Full Stack Developer Intern**, Ulagi IT Services Pvt. Ltd, Tirunelveli (Jun 2026 to Nov 2026)
-> Built ITSM modules with React, TypeScript, Node.js, Express and PostgreSQL.
+**Frontend and Backend Intern**, PineSphere Solutions, Coimbatore (Jul 2024 to Aug 2024)<br>
+Built responsive frontends, Django backends and a blog app with REST APIs.
 
-> [!TIP]
-> **Frontend and Backend Intern**, PineSphere Solutions, Coimbatore (Jul 2024 to Aug 2024)
-> Built responsive frontends, Django backends and a blog app with REST APIs.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:7928CA,100:0070F3&text=Coding%20and%20GitHub%20Stats&fontSize=28&fontColor=ffffff" alt="Coding and GitHub Stats" />
+## Coding and activity
 
 <div align="center">
 
-![CodeChef](https://img.shields.io/badge/CodeChef-256_solved-5B4638?style=for-the-badge&logo=codechef&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-66_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-![HackerRank](https://img.shields.io/badge/HackerRank-Python_2_star-00A34A?style=for-the-badge&logo=hackerrank&logoColor=white)
+![CodeChef](https://img.shields.io/badge/CodeChef-256_solved-1E3A8A?style=for-the-badge&logo=codechef&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-66_solved-1E3A8A?style=for-the-badge&logo=leetcode&logoColor=white)
+![HackerRank](https://img.shields.io/badge/HackerRank-Python_2_star-1E3A8A?style=for-the-badge&logo=hackerrank&logoColor=white)
 
-<img src="https://streak-stats.demolab.com?user=AnusuyaSanjeevirajan&theme=radical&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=AnusuyaSanjeevirajan&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AnusuyaSanjeevirajan&theme=radical" alt="Languages by repository" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:00DFD8,50:7928CA,100:FF0080&section=footer&text=Thanks%20for%20visiting&fontSize=26&fontColor=ffffff" alt="Thanks for visiting" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0F766E,50:1E3A8A,100:0F172A" alt="" />
 
 </div>
